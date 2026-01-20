@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Test images (add your test images separately)
+*.png
+*.jpg
+*.jpeg
+*.pgm
+!examples/*.png
+!examples/*.jpg
+
+# Data directories (too large for git)
+data/
+BOSSbase*/
+BOWS2*/
+
+# Logs and results (regenerated during training)
+results/*.log
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+/tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large model checkpoints (keep only best_model.pt)
+checkpoints/*/checkpoint_*.pt
+!checkpoints/*/best_model.pt
+
+# Jupyter
+.ipynb_checkpoints/
